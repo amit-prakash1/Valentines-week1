@@ -498,28 +498,28 @@
                 day: 'Rose Day',
                 date: 'February 7',
                 icon: '🌹',
-                message: `Like a rose that blooms in the morning light, you bring beauty and fragrance to my life. Every petal reminds me of a reason I love you. You are my garden of happiness, my eternal spring. Today, I give you not just roses, but my heart wrapped in their petals.`,
+                message: `If I could give you one thing in life, It would be the ability to see yourself through my eyes, because then you would know how special you are to me. This rose is just a small reminder that my heart quietly chose you.`,
                 color: '--rose-pink'
             },
             {
                 day: 'Propose Day',
                 date: 'February 8',
                 icon: '💍',
-                message: `Every day with you feels like I'm proposing all over again. You make ordinary moments extraordinary. I choose you today, tomorrow, and always. Will you continue to be my forever? Because with you, every day is a yes to love, to laughter, to us.`,
+                message: `I don’t know what the future looks like. But I know one thing for sure that I want you in every part of it. Not just in my happy days, but in my ordinary days too. Stay with me, not for a moment, but for a lifetime.`,
                 color: '--warm-gold'
             },
             {
                 day: 'Chocolate Day',
                 date: 'February 9',
                 icon: '🍫',
-                message: `You're sweeter than the finest chocolate, more delightful than any treat. Just like chocolate melts in warmth, I melt in your love. You're the sweetness that makes life worth savoring, one beautiful moment at a time.`,
+                message: `Life already feels sweeter because you are in it. But today I still got you chocolate, just in case you forget how much sweetness you bring into my world.`,
                 color: '--chocolate'
             },
             {
                 day: 'Teddy Day',
                 date: 'February 10',
                 icon: '🧸',
-                message: `Like a teddy bear that brings comfort and warmth, you are my safe place, my cozy corner in this chaotic world. I want to hold you close, just like a cherished teddy, and never let go. You're my cuddle buddy for life.`,
+                message: `I wish I could give you a hug whenever you needed one until then, let this teddy do my job. But remember no teddy in this world can hold you as safely as I would.`,
                 color: '--teddy-brown'
             },
             {
@@ -539,7 +539,7 @@
             {
                 day: 'Kiss Day',
                 date: 'February 13',
-                icon: '💋',
+                icon: '😘',
                 message: `Your kisses are poetry written on my lips, magic captured in a moment. They make my heart race and time stand still. Every kiss is a promise, a celebration, a reminder of how lucky I am to have you. Here's to stealing more kisses and creating more magical moments.`,
                 color: '--kiss-red'
             },
@@ -571,7 +571,8 @@
         // Render current day
         function renderCurrentDay() {
             const currentIndex = getCurrentDayIndex();
-            const day = valentineWeek[currentIndex];
+            // const day = valentineWeek[currentIndex];
+            const day = valentineWeek[1];
             const card = document.getElementById('currentDayCard');
             
             const dayPhotos = photos[currentIndex] || [];
@@ -710,4 +711,5 @@
         }, 60000);
     </script>
 </body>
+
 </html>
