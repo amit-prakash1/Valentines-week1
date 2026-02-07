@@ -571,8 +571,8 @@
         // Render current day
         function renderCurrentDay() {
             const currentIndex = getCurrentDayIndex();
-            // const day = valentineWeek[currentIndex];
-            const day = valentineWeek[1];
+            const day = valentineWeek[currentIndex];
+            // const day = valentineWeek[1];
             const card = document.getElementById('currentDayCard');
             
             const dayPhotos = photos[currentIndex] || [];
@@ -713,3 +713,4 @@
 </body>
 
 </html>
+
